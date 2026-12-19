@@ -78,9 +78,9 @@ python main.py
 
 ```
 🎮 Статус сервера Minecraft
+:satellite: Версия  |  :busts_in_silhouette: Игроки  |  :link: Адрес
 ┌─────────────────────────────┐
 │  ☽ PlazmoCraft › 1.21.11 ☄  │  ← MOTD картинкой
 │  Природа не прощает слабых. │
 └─────────────────────────────┘
-:satellite: Версия  |  :busts_in_silhouette: Игроки  |  :link: Адрес
 ```
